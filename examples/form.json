@@ -1,0 +1,5 @@
+{
+  "button": { "save": "Save", "cancel": "Cancel" },
+  "form": { "label": { "email": "Email", "password": "Password" } },
+  "note": "Not in the dictionary"
+}

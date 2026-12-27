@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.xlsx
+output_json_malay/
+output_processed/
+jq.exe
